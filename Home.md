@@ -1,6 +1,6 @@
-`$ sudo chmod +x redtail/tools/install/ZED_SDK_Tegra_JP44_v3.2.2.run`
+`$ sudo chmod +x redtail/ZED_SDK_Tegra_JP42_v3.2.2.run`
 
-`$ ./redtail/tools/install/ZED_SDK_Tegra_JP44_v3.2.2.run`
+`$ ./redtail/ZED_SDK_Tegra_JP42_v3.2.2.run`
 
 `cd /etc`
 
